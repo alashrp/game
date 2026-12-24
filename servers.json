@@ -1,0 +1,30 @@
+[
+    {
+        "online": "20",
+        "maxonline": "1000",
+        "color": "00FFFF",
+        "x2": "true",
+        "key": "1424",
+        "name": "ALASH RP | ASTANA",
+        "firstname": "ASTANA",
+        "secondname": "",
+        "url": "astana.blackrussia.online",
+        "ip": "188.127.241.74",
+        "port": "3509"
+
+    },
+    {
+        "online": "20",
+        "maxonline": "1000",
+        "color": "800000",
+        "x2": "true",
+        "key": "1424",
+        "name": "ALASH RP | TEST",
+        "firstname": "TEST",
+        "secondname": "",
+        "url": "youtube.blackrussia.online",
+        "ip": "",
+        "port": "1397"
+
+    }
+]
